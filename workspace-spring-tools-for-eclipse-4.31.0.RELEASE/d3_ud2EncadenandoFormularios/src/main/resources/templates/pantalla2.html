@@ -1,0 +1,29 @@
+<h2>Preferencias del viaje</h2>
+<form th:action="@{/pantalla3}" method="post">
+    <!-- Campos ocultos de pantalla1 -->
+    <input type="hidden" name="nombre" th:value="${nombre}">
+    <input type="hidden" name="edad" th:value="${edad}">
+    <input type="hidden" name="sexo" th:value="${sexo}">
+    <input type="hidden" name="nacionalidad" th:value="${nacionalidad}">
+
+    Tipo de alojamiento:
+    <input type="radio" name="alojamiento" value="Hotel" th:checked="${alojamiento=='Hotel'}">Hotel
+    <input type="radio" name="alojamiento" value="Hostal" th:checked="${alojamiento=='Hostal'}">Hostal<br>
+
+    Actividades:
+    <input type="checkbox" name="actividades" value="Senderismo" th:checked="${actividades=='Senderismo'}">Senderismo
+    <input type="checkbox" name="actividades" value="Cultura" th:checked="${actividades=='Cultura'}">Cultura<br>
+
+    Presupuesto: <input type="number" name="presupuesto" th:value="${presupuesto}" required><br>
+
+    <button type="submit">Siguiente</button>
+</form>
+
+<form th:action="@{ / }" method="post">
+    <!-- Botón atrás -->
+    <input type="hidden" name="nombre" th:value="${nombre}">
+    <input type="hidden" name="edad" th:value="${edad}">
+    <input type="hidden" name="sexo" th:value="${sexo}">
+    <input type="hidden" name="nacionalidad" th:value="${nacionalidad}">
+    <button type="submit">Atrás</button>
+</form>

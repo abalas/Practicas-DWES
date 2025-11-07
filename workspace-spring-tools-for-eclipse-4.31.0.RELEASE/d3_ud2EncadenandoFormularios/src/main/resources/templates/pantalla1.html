@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Datos Personales</title>
+</head>
+<body>
+<h2>Datos Personales</h2>
+<form th:action="@{/pantalla2}" method="post">
+    Nombre: <input type="text" name="nombre" th:value="${nombre}" required><br>
+    Edad: <input type="number" name="edad" th:value="${edad}" required><br>
+    Sexo:
+    <input type="radio" name="sexo" value="Masculino" th:checked="${sexo=='Masculino'}">Masculino
+    <input type="radio" name="sexo" value="Femenino" th:checked="${sexo=='Femenino'}">Femenino<br>
+    Nacionalidad:
+    <select name="nacionalidad">
+        <option value="Española" th:selected="${nacionalidad=='Española'}">Española</option>
+        <option value="Otra" th:selected="${nacionalidad=='Otra'}">Otra</option>
+    </select><br>
+    <button type="submit">Siguiente</button>
+</form>
+</body>
+</html>

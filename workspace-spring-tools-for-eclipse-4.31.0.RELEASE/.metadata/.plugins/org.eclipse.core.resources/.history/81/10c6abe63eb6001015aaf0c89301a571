@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de saludo</title>
+</head>
+<body>
+    <h1>¡Bienvenido!</h1>
+    <p>Escribe tu nombre para recibir un saludo:</p>
+
+    <!-- El formulario se envía a /hola con método POST -->
+    <form action="/hola" method="post">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

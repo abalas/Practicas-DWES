@@ -1,0 +1,12 @@
+package com.example.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+
+public class ControlladorHolaParametro {
+	
+	@GetMapping("/")
+	public String mostrarMensaje() {
+		return "Hola Mundo desde Springboot!";
+	}
+
+}

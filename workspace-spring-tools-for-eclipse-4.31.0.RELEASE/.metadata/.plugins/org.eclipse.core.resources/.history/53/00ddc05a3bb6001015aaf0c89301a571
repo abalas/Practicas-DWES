@@ -1,0 +1,24 @@
+package com.example.demo;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+import ch.qos.logback.core.model.Model;
+
+@Controller
+public class SaludoController {
+	@GetMapping("/")
+	public String mostrarFormulario() {
+		return "formulario";
+	}
+	@PostMapping("/hola")
+	public String procesarFormulario(@RequestParam String nombre, Model model ) {
+		model.addAtribute("nombreUsuario", nombre);
+		
+		return "saludo";
+	}
+	
+
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Índice de Grasa Corporal</title>
+</head>
+<body>
+<h1>Calcular Índice de Grasa Corporal</h1>
+
+<form th:action="@{/calcular}" th:object="${datosFormulario}" method="post">
+    <label>Peso (kg):</label>
+    <input type="number" step="0.01" th:field="*{peso}" required/><br><br>
+
+    <label>Estatura (m):</label>
+    <input type="number" step="0.01" th:field="*{estatura}" required/><br><br>
+
+    <label>Edad:</label>
+    <input type="number" th:field="*{edad}" required/><br><br>
+
+    <label>Género:</label>
+    <select th:field="*{genero}">
+        <option value="1">Hombre</option>
+        <option value="2">Mujer</option>
+    </select><br><br>
+
+    <button type="submit">Calcular</button>
+</form>
+</body>
+</html>

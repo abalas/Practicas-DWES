@@ -1,0 +1,28 @@
+<h2>Resumen del Registro</h2>
+<ol>
+    <li th:text="'Nombre: ' + ${nombre}"></li>
+    <li th:text="'Edad: ' + ${edad}"></li>
+    <li th:text="'Sexo: ' + ${sexo}"></li>
+    <li th:text="'Nacionalidad: ' + ${nacionalidad}"></li>
+    <li th:text="'Alojamiento: ' + ${alojamiento}"></li>
+    <li th:text="'Actividades: ' + ${actividades}"></li>
+    <li th:text="'Presupuesto: ' + ${presupuesto}"></li>
+    <li th:text="'Fecha inicio: ' + ${fechaInicio}"></li>
+    <li th:text="'Fecha fin: ' + ${fechaFin}"></li>
+    <li th:text="'Transporte: ' + ${transporte}"></li>
+</ol>
+
+<form th:action="@{/pantalla3}" method="post">
+    <!-- Botón atrás -->
+    <input type="hidden" name="nombre" th:value="${nombre}">
+    <input type="hidden" name="edad" th:value="${edad}">
+    <input type="hidden" name="sexo" th:value="${sexo}">
+    <input type="hidden" name="nacionalidad" th:value="${nacionalidad}">
+    <input type="hidden" name="alojamiento" th:value="${alojamiento}">
+    <input type="hidden" name="actividades" th:value="${actividades}">
+    <input type="hidden" name="presupuesto" th:value="${presupuesto}">
+    <input type="hidden" name="fechaInicio" th:value="${fechaInicio}">
+    <input type="hidden" name="fechaFin" th:value="${fechaFin}">
+    <input type="hidden" name="transporte" th:value="${transporte}">
+    <button type="submit">Atrás</button>
+</form>

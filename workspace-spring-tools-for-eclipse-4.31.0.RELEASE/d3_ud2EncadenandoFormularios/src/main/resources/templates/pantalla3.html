@@ -1,0 +1,33 @@
+<h2>Fechas y transporte</h2>
+<form th:action="@{/resumen}" method="post">
+    <!-- Campos ocultos de pantalla1 y pantalla2 -->
+    <input type="hidden" name="nombre" th:value="${nombre}">
+    <input type="hidden" name="edad" th:value="${edad}">
+    <input type="hidden" name="sexo" th:value="${sexo}">
+    <input type="hidden" name="nacionalidad" th:value="${nacionalidad}">
+    <input type="hidden" name="alojamiento" th:value="${alojamiento}">
+    <input type="hidden" name="actividades" th:value="${actividades}">
+    <input type="hidden" name="presupuesto" th:value="${presupuesto}">
+
+    Fecha inicio: <input type="date" name="fechaInicio" th:value="${fechaInicio}" required><br>
+    Fecha fin: <input type="date" name="fechaFin" th:value="${fechaFin}" required><br>
+    Transporte:
+    <select name="transporte">
+        <option value="Avión" th:selected="${transporte=='Avión'}">Avión</option>
+        <option value="Tren" th:selected="${transporte=='Tren'}">Tren</option>
+    </select><br>
+
+    <button type="submit">Ver Resumen</button>
+</form>
+
+<form th:action="@{/pantalla2}" method="post">
+    <!-- Botón atrás -->
+    <input type="hidden" name="nombre" th:value="${nombre}">
+    <input type="hidden" name="edad" th:value="${edad}">
+    <input type="hidden" name="sexo" th:value="${sexo}">
+    <input type="hidden" name="nacionalidad" th:value="${nacionalidad}">
+    <input type="hidden" name="alojamiento" th:value="${alojamiento}">
+    <input type="hidden" name="actividades" th:value="${actividades}">
+    <input type="hidden" name="presupuesto" th:value="${presupuesto}">
+    <button type="submit">Atrás</button>
+</form>

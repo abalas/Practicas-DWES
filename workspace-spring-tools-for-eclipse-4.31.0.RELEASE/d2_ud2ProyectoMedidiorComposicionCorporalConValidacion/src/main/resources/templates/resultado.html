@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+</head>
+<body>
+<h1>Resultado del Cálculo</h1>
+
+<p>Porcentaje de grasa corporal estimado: <span th:text="${resultado}"></span>%</p>
+<p>Clasificación: <strong th:text="${clasificacion}"></strong></p>
+
+<a th:href="@{/}">Volver</a>
+</body>
+</html>

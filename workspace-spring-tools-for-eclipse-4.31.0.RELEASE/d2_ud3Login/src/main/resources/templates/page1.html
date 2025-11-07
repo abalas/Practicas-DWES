@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Página 1</title>
+</head>
+<body>
+<h2>Bienvenido, <span th:text="${username}"></span>!</h2>
+<p>Esta es la página 1.</p>
+
+<a th:href="@{/page2(username=${username})}">Ir a página 2 ➡️</a><br><br>
+<a href="/">Cerrar sesión</a>
+</body>
+</html>
